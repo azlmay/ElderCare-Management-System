@@ -1,0 +1,9 @@
+# Uploaded files (personal data) - do not push
+uploads/*/*
+!uploads/*/.gitkeep
+!uploads/.htaccess
+
+# Editor / OS files
+.vscode/
+.DS_Store
+Thumbs.db

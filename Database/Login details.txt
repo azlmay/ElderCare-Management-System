@@ -1,0 +1,6 @@
+Demo login details (password for all users: Demo@123)
+
+Admin  ==> admin@example.com
+Doctor ==> doctor@example.com
+Nurse  ==> nurse@example.com
+Host   ==> host@example.com
