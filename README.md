@@ -22,7 +22,7 @@ A web-based system for managing home care for elderly people. House hosts (famil
 1. Install [XAMPP](https://www.apachefriends.org/).
 2. Clone this repository into `C:\xampp\htdocs\`:
    ```bash
-   git clone https://github.com/Rifdha-Razmi/<repo-name>.git eldercare
+   git clone https://github.com/azlmay/ElderCare-Management-System.git eldercare
    ```
 3. Start **Apache** and **MySQL** from the XAMPP Control Panel.
 4. Open `http://localhost/phpmyadmin`, create a database named `eldercare_system`, and import `Database/eldercare_system.sql`.
@@ -58,7 +58,15 @@ fpdf/         FPDF library
 assets/       CSS, JS, images and fonts
 ```
 
-## Contributors
+## Team & Contributions
 
-- Rifdha Zainab ([@Rifdha-Razmi](https://github.com/Rifdha-Razmi))
-<!-- Add other team members here -->
+Group project by Industrial Information Technology undergraduates at Uva Wellassa University of Sri Lanka.
+
+| Member | Contribution |
+|---|---|
+| M.A.A. Ahamed ([@azlmay](https://github.com/azlmay)) | Frontend & UI coordination: designed the user interfaces, built the navigation structure and main pages, presentation |
+| D.T. Ukwatta | Admin panel & backend logic: user management, data handling, appointment and update logic, documentation |
+| P.D.S.H.K. Gunathilaka | Doctor & appointment management: doctor profiles, availability and schedules, appointment booking, patient–doctor interactions, presentation |
+| H.K.N. Wickramarathna | Hospital info & system integration: hospital and service-related sections, presentation |
+
+All members worked together on the use case, ER and class diagrams.
